@@ -1,0 +1,33 @@
+{
+  "card": "《道渊》v5.5.7",
+  "generatedAt": "2026-12-02",
+  "phoneRuntime": {
+    "file": "scripts/daoyuan-phone-runtime-r8.3-patched.js",
+    "bytes": 8536789,
+    "sha256": "17af47f1ac68bff4fe4002096d8812835637fc1df49894e4fac5a67cbc8eb601",
+    "bundledLabel": "V1.3.8 R8.3",
+    "upstream": "linxin1925/DaoYuan-Phone@d1b4ddb15364e9fb9a9bf1bbc91765d4e5f200c5",
+    "patches": [
+      "inline sanitized config helper as blob (no remote import)",
+      "disable fetch hook installation (vi) and fake empty response branch",
+      "empty blacklist arrays tn/nn/an/on",
+      "remove proxy_password from chat proxy fallback and model list request",
+      "wrap GENERATION_AFTER_COMMANDS prompt injection in try/catch",
+      "reader: do not hide original text when reader has no content",
+      "disable phone online update (local stub) and remove github update api url"
+    ]
+  },
+  "configHelper": {
+    "file": "scripts/daoyuan-config-helper-1.4.17-sanitized.js",
+    "bytes": 301166,
+    "sha256": "fe920f6bd8b07697a0f3535e16dba65b48c797803640d59dccaaec9180c87ea6",
+    "version": "1.4.17",
+    "upstream": "NLKASHEI/114514@open/道渊配置小助手.min.js",
+    "patches": [
+      "no fetch hook install, no fake response, no Zn interception log call",
+      "empty blacklist arrays",
+      "remove proxy_password from model list request",
+      "disable remote self-update (Za) and remote reload"
+    ]
+  }
+}
