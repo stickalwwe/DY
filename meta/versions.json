@@ -1,33 +1,69 @@
 {
-  "card": "《道渊》v5.5.7",
-  "generatedAt": "2026-12-02",
-  "phoneRuntime": {
-    "file": "scripts/daoyuan-phone-runtime-r8.3-patched.js",
-    "bytes": 8536789,
-    "sha256": "17af47f1ac68bff4fe4002096d8812835637fc1df49894e4fac5a67cbc8eb601",
-    "bundledLabel": "V1.3.8 R8.3",
-    "upstream": "linxin1925/DaoYuan-Phone@d1b4ddb15364e9fb9a9bf1bbc91765d4e5f200c5",
-    "patches": [
-      "inline sanitized config helper as blob (no remote import)",
-      "disable fetch hook installation (vi) and fake empty response branch",
-      "empty blacklist arrays tn/nn/an/on",
-      "remove proxy_password from chat proxy fallback and model list request",
-      "wrap GENERATION_AFTER_COMMANDS prompt injection in try/catch",
-      "reader: do not hide original text when reader has no content",
-      "disable phone online update (local stub) and remove github update api url"
-    ]
-  },
-  "configHelper": {
-    "file": "scripts/daoyuan-config-helper-1.4.17-sanitized.js",
-    "bytes": 301166,
-    "sha256": "fe920f6bd8b07697a0f3535e16dba65b48c797803640d59dccaaec9180c87ea6",
-    "version": "1.4.17",
-    "upstream": "NLKASHEI/114514@open/道渊配置小助手.min.js",
-    "patches": [
-      "no fetch hook install, no fake response, no Zn interception log call",
-      "empty blacklist arrays",
-      "remove proxy_password from model list request",
-      "disable remote self-update (Za) and remote reload"
-    ]
+  "card": "《道渊》",
+  "generatedAt": "2026-12-10",
+  "versions": {
+    "v5.5.7": {
+      "phoneRuntime": {
+        "file": "scripts/daoyuan-phone-runtime-r8.3-patched.js",
+        "bytes": 8536789,
+        "sha256": "17af47f1ac68bff4fe4002096d8812835637fc1df49894e4fac5a67cbc8eb601",
+        "bundledLabel": "V1.3.8 R8.3",
+        "upstream": "linxin1925/DaoYuan-Phone@d1b4ddb15364e9fb9a9bf1bbc91765d4e5f200c5",
+        "patches": [
+          "inline sanitized config helper as blob (no remote import)",
+          "disable fetch hook installation (vi) and fake empty response branch",
+          "empty blacklist arrays tn/nn/an/on",
+          "remove proxy_password from chat proxy fallback and model list request",
+          "wrap GENERATION_AFTER_COMMANDS prompt injection in try/catch",
+          "reader: do not hide original text when reader has no content",
+          "disable phone online update (local stub) and remove github update api url"
+        ]
+      },
+      "configHelper": {
+        "file": "scripts/daoyuan-config-helper-1.4.17-sanitized.js",
+        "bytes": 301166,
+        "sha256": "fe920f6bd8b07697a0f3535e16dba65b48c797803640d59dccaaec9180c87ea6",
+        "version": "1.4.17",
+        "upstream": "NLKASHEI/114514@open/道渊配置小助手.min.js",
+        "patches": [
+          "no fetch hook install, no fake response, no Zn interception log call",
+          "empty blacklist arrays",
+          "remove proxy_password from model list request",
+          "disable remote self-update (Za) and remote reload"
+        ]
+      }
+    },
+    "v5.6": {
+      "phoneRuntime": {
+        "file": "scripts/daoyuan-phone-runtime-1.3.16-patched.js",
+        "bytes": 8603579,
+        "sha256": "d983f5cfba9d037b380a3c79b881b26135658a23d14e8f8981f0b7e4e98190fc",
+        "bundledLabel": "V1.3.16 R8.3",
+        "upstream": "linxin1925/DaoYuan-Phone@13b77ad61e962d5675ef0bce9aa32fe369f9f096",
+        "upstreamSha256": "669bfa2c2fb8ae69b42ac6f9d74467fbb7e37a6a96515ceb8bfbe707a19be524",
+        "patches": [
+          "inline sanitized config helper 1.6.7 as blob (no remote import)",
+          "disable fetch hook install (Di) and fake empty response branch (Ai)",
+          "empty blacklist arrays dn/un/mn/bn",
+          "remove proxy_password from chat proxy fallback and model list request",
+          "wrap GENERATION_AFTER_COMMANDS prompt injection in try/catch",
+          "reader: do not hide original text when reader has no content",
+          "disable phone online update stub and remove github update api url"
+        ]
+      },
+      "configHelper": {
+        "file": "scripts/daoyuan-config-helper-1.6.7-sanitized.js",
+        "bytes": 304987,
+        "sha256": "ef8c6ace6d4508d41171b6ab53c43406ac5618ec86d17add42c6d6f0d80cd319",
+        "version": "1.6.7",
+        "upstream": "NLKASHEI/114514@open/道渊配置小助手.min.js",
+        "patches": [
+          "no fetch hook install, no fake response, no interception log call",
+          "empty blacklist arrays",
+          "remove proxy_password from model list request",
+          "disable remote self-update (bo) and remote reload"
+        ]
+      }
+    }
   }
 }
